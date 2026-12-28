@@ -905,7 +905,7 @@ dependencies = [
  "jni-sys",
  "log",
  "simd_cesu8",
- "thiserror 2.0.24",
+ "thiserror 2.0.25",
  "windows-link 0.100.0",
 ]
 
@@ -962,7 +962,7 @@ dependencies = [
  "jsonptr",
  "serde",
  "serde_json",
- "thiserror 2.0.24",
+ "thiserror 2.0.25",
 ]
 
 [[package]]
@@ -975,7 +975,7 @@ dependencies = [
  "pest_derive",
  "regex",
  "serde_json",
- "thiserror 2.0.24",
+ "thiserror 2.0.25",
 ]
 
 [[package]]
@@ -1087,7 +1087,7 @@ dependencies = [
  "serde",
  "serde-saphyr 0.0.29",
  "serde_json",
- "thiserror 2.0.24",
+ "thiserror 2.0.25",
  "tokio",
  "tokio-util",
  "tower",
@@ -1121,7 +1121,7 @@ dependencies = [
  "serde",
  "serde-saphyr 2.2.0",
  "serde_json",
- "thiserror 2.0.24",
+ "thiserror 2.0.25",
  "tokio",
  "tokio-util",
  "tower",
@@ -1145,7 +1145,7 @@ dependencies = [
  "serde",
  "serde-value",
  "serde_json",
- "thiserror 2.0.24",
+ "thiserror 2.0.25",
 ]
 
 [[package]]
@@ -1163,7 +1163,7 @@ dependencies = [
  "serde",
  "serde-value",
  "serde_json",
- "thiserror 2.0.24",
+ "thiserror 2.0.25",
 ]
 
 [[package]]
@@ -1216,7 +1216,7 @@ dependencies = [
  "pin-project",
  "serde",
  "serde_json",
- "thiserror 2.0.24",
+ "thiserror 2.0.25",
  "tokio",
  "tokio-util",
  "tracing",
@@ -2004,11 +2004,11 @@ dependencies = [
 
 [[package]]
 name = "thiserror"
-version = "2.0.24"
+version = "2.0.25"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "c21300cb2a837045128c2d4c73955e9e85128ad08d789c1b41c24ee1b116d8d6"
+checksum = "42bb9719759669f24337b13e09da6726d9cf6c1528d801f7a751f62760f25107"
 dependencies = [
- "thiserror-impl 2.0.24",
+ "thiserror-impl 2.0.25",
 ]
 
 [[package]]
@@ -2024,9 +2024,9 @@ dependencies = [
 
 [[package]]
 name = "thiserror-impl"
-version = "2.0.24"
+version = "2.0.25"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "a34eeede7ab47a68da2c8682932c532f95f05d48040854615b1abea0beb3f2a1"
+checksum = "ed5b08946cafb02db38585bb7ef0bc58b735a1ae0eff9a12e13e67ed3f10fe98"
 dependencies = [
  "proc-macro2",
  "quote",
